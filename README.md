@@ -24,8 +24,8 @@ Built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, **AOS
    - **AI Workflow**: GitHub Copilot, ChatGPT, Claude, Gemini
 
 3. **Authentic Projects**:
-   - **FoodCart (Flagship)**: Full-stack food ordering platform built with Java, JSP, Servlets, JDBC, and MySQL on clean MVC architecture with role-based auth and live cloud deployment on Railway.
-   - **MoodWave (Featured)**: Dynamic music streaming and discovery application with mood-based recommendations, user playlists, and responsive UI live on Vercel.
+   - **FoodCart (Flagship)**: Full-stack food ordering platform built with Java, JSP, Servlets, JDBC, and MySQL on clean MVC architecture with role-based auth and live cloud deployment on Render: https://foodcart-m7p1.onrender.com/
+   - **MoodWave (Featured)**: Dynamic music streaming and discovery application with mood-based recommendations, user playlists, and responsive UI live on Vercel: https://mood-wave-sigma.vercel.app/
 
 4. **Authentic Experience & Academic Journey**:
    - **Java Full Stack Development Intern** — TAP Academy, Bengaluru (2026)

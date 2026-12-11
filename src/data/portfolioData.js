@@ -264,10 +264,10 @@ export const projects = [
       "Robust relational database design with JDBC transaction handling in MySQL",
       "Live production deployment on Railway cloud"
     ],
-    techTags: ["Java", "JSP", "Servlets", "JDBC", "MySQL", "MVC Architecture", "Apache Tomcat", "Railway"],
+    techTags: ["Java", "JSP", "Servlets", "JDBC", "MySQL", "MVC Architecture", "Apache Tomcat", "Render"],
     links: {
-      github: "https://github.com/mpasupathi756-jpg",
-      demo: "https://foodcart-production-affe.up.railway.app",
+      github: "https://github.com/mpasupathi756-jpg/FoodCart",
+      demo: "https://foodcart-m7p1.onrender.com/",
     },
     isFlagship: true,
   },
@@ -287,8 +287,8 @@ export const projects = [
     ],
     techTags: ["Full Stack", "JavaScript", "Music APIs", "PostgreSQL / MySQL", "Responsive UI", "Vercel"],
     links: {
-      github: "https://github.com/mpasupathi756-jpg",
-      demo: "https://mood-wave-gilt.vercel.app/",
+      github: "https://github.com/mpasupathi756-jpg/Mood-Wave",
+      demo: "https://mood-wave-sigma.vercel.app/",
     },
     isFlagship: false,
   }
