@@ -262,7 +262,7 @@ export const projects = [
       "Role-based authentication & session security for users and administrators",
       "Dynamic menu browsing, real-time cart manipulation, and order lifecycle management",
       "Robust relational database design with JDBC transaction handling in MySQL",
-      "Live production deployment on Railway cloud"
+      "Live production deployment on Render cloud"
     ],
     techTags: ["Java", "JSP", "Servlets", "JDBC", "MySQL", "MVC Architecture", "Apache Tomcat", "Render"],
     links: {
